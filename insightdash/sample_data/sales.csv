@@ -1,0 +1,13 @@
+date,region,category,product,units_sold,revenue,customer_rating
+2026-01-05,East,Software,Starter Plan,24,1200,4.2
+2026-01-12,West,Hardware,Smart Sensor,18,2340,4.6
+2026-01-20,North,Software,Team Plan,15,2250,4.4
+2026-02-03,South,Services,Implementation,8,3200,4.7
+2026-02-14,East,Hardware,Smart Sensor,22,2860,4.5
+2026-02-22,West,Software,Starter Plan,31,1550,4.1
+2026-03-04,North,Services,Training,12,1800,4.8
+2026-03-15,South,Software,Team Plan,19,2850,4.3
+2026-03-26,East,Services,Implementation,6,2400,4.6
+2026-04-08,West,Hardware,Smart Sensor,27,3510,4.7
+2026-04-19,North,Software,Starter Plan,35,1750,4.0
+2026-04-27,South,Services,Training,16,2400,4.9
