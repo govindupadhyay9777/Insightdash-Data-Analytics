@@ -1,8 +1,8 @@
 """InsightDash: local-first CSV exploration. No uploaded data is persisted."""
-from io import BytesIO
 import pandas as pd
 import plotly.express as px
 import streamlit as st
+from csv_utils import read_csv
 
 MAX_UPLOAD_MB = 10
 MAX_ROWS = 100_000
@@ -12,20 +12,8 @@ st.title("InsightDash")
 st.caption("Explore a CSV privately in your browser session. Uploaded files are not saved by this application.")
 
 @st.cache_data(show_spinner=False)
-def read_csv(data: bytes) -> pd.DataFrame:
-    if len(data) > MAX_UPLOAD_MB * 1024 * 1024:
-        raise ValueError("File exceeds the 10 MB limit.")
-    if not data:
-        raise ValueError("The file is empty.")
-    frame = pd.read_csv(BytesIO(data), nrows=MAX_ROWS + 1, low_memory=False)
-    if frame.empty or len(frame.columns) == 0:
-        raise ValueError("No data rows found.")
-    if len(frame) > MAX_ROWS:
-        raise ValueError("File exceeds the 100,000 row limit.")
-    if len(frame.columns) > 200:
-        raise ValueError("File has more than 200 columns.")
-    frame.columns = [str(c) for c in frame.columns]
-    return frame
+def parse_upload(data: bytes) -> pd.DataFrame:
+    return read_csv(data)
 
 uploaded = st.file_uploader("Upload CSV (maximum 10 MB and 100,000 rows)", type=["csv"])
 if not uploaded:
@@ -33,7 +21,7 @@ if not uploaded:
     st.stop()
 
 try:
-    df = read_csv(uploaded.getvalue())
+    df = parse_upload(uploaded.getvalue())
 except (ValueError, UnicodeError, pd.errors.ParserError, pd.errors.EmptyDataError) as error:
     st.error(f"Could not read CSV: {error}")
     st.stop()
