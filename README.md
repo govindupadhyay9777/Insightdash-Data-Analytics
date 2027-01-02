@@ -1,27 +1,39 @@
-# 💫 About Me:
-Hi, I'm **Govind Upadhyay**, a passionate BCA student and aspiring software developer. I enjoy building web applications, exploring new technologies, and solving programming problems. I have experience with HTML, CSS, Bootstrap, JavaScript, jQuery, AJAX, Java, C, C++, Python, and SQL. I'm continuously improving my skills in Data Structures and Algorithms, Web Development, and Artificial Intelligence & Machine Learning. I love working on innovative projects, participating in hackathons, and turning ideas into practical solutions. My goal is to become a skilled software developer and contribute to meaningful technology-driven projects. Always learning, building, and growing! 🚀
+# InsightDash — CSV Data Analytics
 
+A local-first interactive analytics dashboard built with **Python, Streamlit, Pandas and Plotly**.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/govind-upadhyay-63807a395?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshyt1098@gamil.com) 
+## Features
+- CSV import (10 MB maximum, 100,000 rows, 200 columns)
+- Data preview, column types, missing values and duplicate counts
+- Numeric statistics and interactive histograms
+- Correlation heatmap when numeric columns are available
+- Export deduplicated CSV (original data stays unchanged)
+- Helpful upload validation messages
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=(govindupadhyay9777)&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=(govindupadhyay9777)&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=(govindupadhyay9777)&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Quick start
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=(govindupadhyay9777)&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+```bash
+python -m venv .venv
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+Open the local address Streamlit prints, normally http://localhost:8501.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=(govindupadhyay9777)&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Test
 
----
-[![](https://komarev.com/ghpvc/?username=(govindupadhyay9777)&icon=0&color=0)](https://visitcount.itsvg.in)
+```bash
+python -m pytest -q
+```
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Data privacy and limits
+Uploads are processed in the active Streamlit session and are not deliberately saved to disk. Streamlit may cache parsed content in server memory; do not upload sensitive personal data to untrusted public deployments. This project does not provide authentication or private user accounts. CSV exports remove exact duplicate rows only; no missing values are silently filled.
+
+## Deployment
+Deploy with Streamlit Community Cloud or any Python hosting service that supports Streamlit, with `app.py` as the entry point. A public deployment has **not** been verified.
+
+## Future work
+Per-column filters, configurable outlier handling, safe download previews, stronger tests, larger files via chunked processing, and role-protected dashboards.
+
+## Tech
+Python · Streamlit · Pandas · Plotly
